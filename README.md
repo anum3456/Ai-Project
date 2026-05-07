@@ -19,7 +19,7 @@ This project automatically detects and recognizes faces through a webcam and mar
 
 ---
 
-# Tech Stack
+#Tech Stack
 
 * **Python**
 * **Flask**
@@ -66,7 +66,7 @@ cd AI-Project
 
 ---
 
-## 2️⃣ Create Virtual Environment (Recommended)
+## Create Virtual Environment (Recommended)
 
 ```bash
 python -m venv venv
@@ -112,7 +112,7 @@ http://127.0.0.1:5000/
 
 ---
 
-#How It Works
+# How It Works
 
 1. Run the Flask application
 2. Open the webcam through the web interface
@@ -137,5 +137,20 @@ The system uses a **K-Nearest Neighbors (KNN)** classifier for face recognition.
 * The model is trained using labeled face data
 * Trained model is saved as:
 
+```bash
+face_recognition_model.pkl
+```
+
+---
+
+#Attendance Format
+
+Attendance is stored in CSV format:
+
+```csv
+Name,Time,Date
+Anum,09:10:21,2026-05-07
+Ayesha,09:12:45,2026-05-07
+```
 
 If you like this project, give it a ⭐ on GitHub and share it with others!
